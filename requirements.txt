@@ -1,0 +1,11 @@
+diffusers
+transformers
+accelerate
+safetensors
+pillow
+opencv-python
+huggingface_hub
+insightface
+onnxruntime-gpu
+controlnet_aux
+peft
